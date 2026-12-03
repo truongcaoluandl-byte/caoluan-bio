@@ -1,0 +1,118 @@
+/* =====================================================================
+   BỘ MÀU XÁM THÉP – CAM ĐỒNG (nam tính, công nghiệp)
+   File này nạp SAU style.css và hv.css nên ghi đè màu cũ.
+   Muốn đổi sắc độ chỉ cần sửa các màu ở khối :root ngay bên dưới.
+   ===================================================================== */
+:root{
+  --bg:#0e1114;
+  --bg2:#14181d;
+  --card:#1a1f26;
+  --card2:#222831;
+  --line:#2e3640;
+  --text:#eef1f4;
+  --muted:#9aa5b1;
+  --gold:#f0903f;      /* cam đồng */
+  --gold2:#ffc88c;
+  --copper:#d9772b;
+  --copper2:#f29a4a;
+  --steel:#b9c4d1;     /* ánh thép */
+  --green:#7fd4a6;
+  --red:#ff8a7a;
+  --blue:#8fb4e8;
+}
+
+/* ---- Khung chung ---- */
+.site-header{background:rgba(14,17,20,.88)}
+.hero{background:
+  radial-gradient(60% 60% at 85% 10%,rgba(224,138,60,.22),transparent 60%),
+  radial-gradient(50% 50% at 0% 100%,rgba(138,151,166,.16),transparent 60%),
+  linear-gradient(var(--bg),var(--bg2))}
+.eyebrow{border-color:rgba(242,154,74,.45);background:rgba(224,138,60,.1)}
+.eyebrow i{background:var(--copper2);box-shadow:0 0 0 4px rgba(242,154,74,.25)}
+.hero h1 em{background:linear-gradient(90deg,#ffd2a0,#f0903f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip.a{color:var(--steel)}
+.chip.b{color:var(--copper2)}
+
+/* ---- Nút chính: chuyển sắc cam đồng ---- */
+.btn-gold{background:linear-gradient(135deg,#f7b165,#cf6a1f);color:#1a0d03;box-shadow:0 10px 28px -10px rgba(224,138,60,.65)}
+.btn-gold:hover{box-shadow:0 14px 32px -10px rgba(242,154,74,.9)}
+.btn-ghost:hover{border-color:var(--copper2);color:var(--gold2)}
+.btn-zalo{background:linear-gradient(135deg,#f5a455,#c2601a);color:#1a0d03;box-shadow:0 10px 28px -10px rgba(224,138,60,.75)}
+
+/* ---- Thẻ, nhãn, danh sách ---- */
+.card:hover{border-color:rgba(242,154,74,.55)}
+.pill{color:#ffd0a2;background:rgba(224,138,60,.13);border-color:rgba(242,154,74,.42)}
+.link-go{color:var(--copper2)}
+.tool .t-ico{background:linear-gradient(135deg,#f7b165,#cf6a1f);color:#1a0d03}
+.tool::after{background:radial-gradient(circle,rgba(224,138,60,.2),transparent 70%)}
+.tags span{border-color:rgba(242,154,74,.45);background:rgba(224,138,60,.09);color:#ffd7ae}
+.tool li::before{background-color:rgba(242,154,74,.16);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f29a4a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.course-box{background:radial-gradient(70% 90% at 0% 0%,rgba(224,138,60,.13),transparent 60%),linear-gradient(180deg,var(--card),#13171c)}
+.lesson-item:hover{border-color:var(--copper2);background:rgba(224,138,60,.09)}
+.lesson-item .n{background:linear-gradient(135deg,#f7b165,#cf6a1f);color:#1a0d03}
+.faq-item{background:linear-gradient(180deg,var(--card),#13171c)}
+.faq-item[open]{border-color:rgba(242,154,74,.55)}
+.site-footer{background:#0a0c0e}
+.site-footer .disc{border-color:rgba(242,154,74,.3);background:rgba(224,138,60,.06);color:#e3c4a4}
+
+/* Nút liên hệ nhỏ (đầu trang, chân trang, nút nổi): một tông cam đồng */
+.top-actions .tbtn,.site-footer .tbtn,.fab{--b:#c9651c}
+.fab{box-shadow:0 10px 26px -6px rgba(201,101,28,.6)}
+
+/* ---- Avatar khung tròn LED: cam -> trắng -> ánh thép ---- */
+.ring.led::before{background:conic-gradient(from 0deg,rgba(224,138,60,.4),rgba(224,138,60,.4))}
+.ring.led::after{background:conic-gradient(from 0deg,rgba(242,154,74,0) 0deg,rgba(242,154,74,.2) 40deg,#f29a4a 110deg,#fff4e6 160deg,#b9c4d1 205deg,rgba(185,196,209,.2) 280deg,rgba(185,196,209,0) 360deg)}
+.ring.led .avatar{box-shadow:0 0 0 1px rgba(255,190,130,.4),0 0 38px 6px rgba(242,154,74,.38),0 0 90px 18px rgba(224,138,60,.22)}
+@keyframes ledglow{
+  0%,100%{box-shadow:0 0 0 1px rgba(255,190,130,.35),0 0 30px 4px rgba(242,154,74,.3),0 0 80px 14px rgba(224,138,60,.16)}
+  50%{box-shadow:0 0 0 1px rgba(255,225,190,.55),0 0 46px 8px rgba(255,170,90,.52),0 0 110px 24px rgba(185,196,209,.22)}
+}
+
+/* ---- Mục Kết nối trực tiếp ---- */
+#lien-he{border-top-color:rgba(242,154,74,.5);border-bottom-color:var(--line);
+  background:
+    radial-gradient(60% 90% at 50% 0%,rgba(224,138,60,.2),transparent 70%),
+    radial-gradient(40% 60% at 85% 100%,rgba(138,151,166,.14),transparent 70%),
+    linear-gradient(180deg,var(--bg2),var(--bg))}
+#lien-he .sec-head .kicker{border-color:rgba(242,154,74,.55);background:rgba(224,138,60,.1)}
+#lien-he .sec-head p{color:#c3ccd6}
+#contact-grid .contact-card{border-color:rgba(255,255,255,.16);background:linear-gradient(145deg,var(--b) 0%,rgba(18,21,26,.95) 140%)}
+#contact-grid .contact-card:nth-child(1){--b:#d9772b}   /* Zalo: cam đồng */
+#contact-grid .contact-card:nth-child(2){--b:#4f5b69}   /* TikTok: gunmetal */
+#contact-grid .contact-card:nth-child(3){--b:#3f5a78}   /* Facebook: xanh thép */
+#contact-grid .contact-card:nth-child(4){--b:#5a6674}   /* Telegram: xám đá */
+#contact-grid .contact-card:nth-child(5){--b:#a8793f}   /* Email: đồng thau */
+#contact-grid .contact-card.feat{box-shadow:0 0 0 2px var(--copper2),0 26px 64px -20px var(--b)}
+@keyframes featglow{
+  0%,100%{box-shadow:0 0 0 2px var(--copper2),0 26px 64px -20px var(--b)}
+  50%{box-shadow:0 0 0 4px rgba(242,154,74,.55),0 30px 80px -16px var(--b)}
+}
+#contact-grid .fast{background:var(--copper2);color:#1a0d03}
+#contact-grid .fast i{background:#1a0d03;box-shadow:0 0 0 3px rgba(26,13,3,.3)}
+
+/* ---- Khung hướng dẫn đăng ký sàn ---- */
+.guide-shell{background:linear-gradient(180deg,var(--card),#13171c)}
+.gtab:hover{border-color:var(--copper2)}
+.gtab[aria-selected="true"]{background:linear-gradient(135deg,#f7b165,#cf6a1f);color:#1a0d03}
+.gtab[aria-selected="true"] b{color:#5a2a05}
+.gpanel .phone{background:#080a0c}
+.gtip{background:rgba(224,138,60,.09);border-color:rgba(242,154,74,.34);color:#f0d9c2}
+
+/* ---- Khung mời học khóa nâng cao ---- */
+.adv{border-color:rgba(242,154,74,.55);background:linear-gradient(145deg,rgba(224,138,60,.22),rgba(14,17,20,.65));box-shadow:0 20px 50px -26px #d9772b}
+.adv p{color:#d3dae2}
+
+/* ---- Trang giáo trình ---- */
+#progress{background:linear-gradient(90deg,#f29a4a,#b9c4d1)}
+.course-hero{background:radial-gradient(60% 80% at 80% 0%,rgba(224,138,60,.16),transparent 60%),var(--bg2)}
+.toc a.active{background:rgba(224,138,60,.16);color:#ffd7ae}
+.article .lesson-no{background:linear-gradient(135deg,#f7b165,#cf6a1f);color:#1a0d03}
+.summary{background:rgba(224,138,60,.08);border-color:rgba(242,154,74,.32);border-left-color:var(--copper2)}
+.callout.ask{background:rgba(224,138,60,.08);border-color:rgba(242,154,74,.38)}
+.callout.ask::before{color:var(--copper2)}
+.calc{border-color:rgba(242,154,74,.42);background:linear-gradient(180deg,rgba(224,138,60,.11),rgba(224,138,60,.02))}
+.calc h3{color:var(--gold2)}
+.calc input:focus{outline-color:var(--copper2)}
+.end-cta{background:radial-gradient(80% 120% at 50% 0%,rgba(224,138,60,.17),transparent 70%),var(--card)}
+.article code,.kbd{color:var(--gold2)}
